@@ -97,7 +97,7 @@ jobs:
       run: |
         go run github.com/ctrf-io/go-ctrf-json-reporter/cmd/go-ctrf-json-reporter@latest -output ctrf-report.json < test-results.json
     - name: Publish Test Report
-      uses: ctrf-io/github-test-reporter@7974087018bf4857cf5a9d78723e152038c3fa31 # v1
+      uses: ctrf-io/github-test-reporter@fdea40942e2afa76f3e6c21a5c411f934c2a0404 # v1
       with:
         report-path: ctrf-report.json
         group-by: suite
